@@ -1,28 +1,34 @@
 # Synapse Browser
 
-A free, privacy-first web browser for Windows 10 and 11, built on Chromium: ad and tracker blocking (Shields), a built-in SynapseVPN button, a password manager with autofill, an optional Synapse account protected by an authenticator app, and Spark, an AI helper that answers questions without an API key.
+A small, private web browser for Windows, written from scratch in its own programming language, Syn. It has no account, no ads and no telemetry.
 
-**Download:** [zynaps.site](https://zynaps.site/#browser) or the newest installer under [Releases](https://github.com/zynaps-site/SynapseBrowser-releases/releases/latest).
-Synapse updates itself, so you only download it once: when a new version is out, click **Update now** in the toolbar.
+**Download:** `Synapse-Setup-<version>.exe` from the [latest release](https://github.com/zynaps-site/SynapseBrowser-releases/releases/latest). It installs for you only and needs no administrator.
 
-This repository only holds the installers and release notes.
+**Windows will warn you.** The installer has no code-signing certificate yet, so SmartScreen says it does not recognize it: choose *More info*, then *Run anyway*. Where Smart App Control is on, Windows blocks it. You can compare the file's SHA-256 with the one in the release notes:
 
-## Guide
+```powershell
+Get-FileHash .\Synapse-Setup-*.exe
+```
 
-### Get started
-Run the installer. The first time Synapse opens, it shows the terms, lets you make it your default browser and imports your bookmarks from Chrome, Edge, Brave, Opera, Vivaldi or Firefox in one click.
+## What it does
 
-### Shields
-Shields blocks ads, trackers and fingerprinting on every site and upgrades pages to HTTPS. Click the shield in the address bar to see what was blocked or to turn Shields off for one site.
+- **Websites** are shown by Microsoft's WebView2, which comes with Windows 11. The rest, from tabs to settings, is Synapse's own.
+- **The shield** blocks ads and trackers and hides or refuses cookie popups, by the lists of uBlock Origin and EasyList. Click it to turn it off for one site.
+- **Passwords,** cards and addresses are encrypted by Windows for your account on this PC, and filled in only when you choose them.
+- **Spark** opens Google's AI Mode page beside the site you are on. What you ask goes to Google, as a search does.
+- **Tabs** in groups, workspaces and side by side; import from other browsers; dark mode; Reader Mode.
+- **Updates** are signed. Synapse looks for them on GitHub and installs one only when you say so.
 
-### Passwords and autofill
-Synapse offers to save a password after you sign in somewhere. Saved passwords, cards, addresses and email aliases are encrypted on your PC and filled only on the site they belong to (cards and addresses only on secure https pages). Open them at `synapse://passwords`.
+## Coming from version 0.1.17 or older
 
-### Synapse account (optional)
-Make an account to sync bookmarks, shortcuts and Spark chats between your PCs. An authenticator app (like Google Authenticator or Microsoft Authenticator) is required. Only your nickname is ever shown to others.
+That was a different program, built on Electron. The new Synapse installs beside it and does not take over its data. Uninstall the old one in Windows' settings when you no longer need it.
 
-### Shortcuts
-Ctrl+T new tab · Ctrl+Shift+N private window · Ctrl+H history · Ctrl+J downloads · Ctrl+, settings · Ctrl+F find · Ctrl+D bookmark
+## Shortcuts
 
-## Help
-Email [support@zynaps.site](mailto:support@zynaps.site).
+Ctrl+T new tab · Ctrl+Shift+T reopen a tab · Ctrl+Shift+N private window · Ctrl+H history · Ctrl+J downloads · Ctrl+D bookmark · Ctrl+F find · Ctrl+Shift+S screenshot · Ctrl+, settings
+
+## Help and license
+
+Email [support@zynaps.site](mailto:support@zynaps.site). Synapse is free to use and proprietary: see [LICENSE](LICENSE). This repository holds the installers and release notes, not the source.
+
+The filter lists are not part of Synapse. It downloads them from their makers: uBlock Origin's are under the GNU General Public License 3, EasyList's under that or CC BY-SA 3.0.

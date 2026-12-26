@@ -1,24 +1,32 @@
-MIT License
+Proprietary license
 
-Copyright (c) 2026 Synapse (zynaps.site)
+Copyright © 2026 Synapse (zynaps.site). All Rights Reserved.
 
-Permission is hereby granted, free of charge, to any person obtaining a copy
-of this software and associated documentation files (the "Software"), to deal
-in the Software without restriction, including without limitation the rights
-to use, copy, modify, merge, publish, distribute, sublicense, and/or sell
-copies of the Software, and to permit persons to whom the Software is
-furnished to do so, subject to the following conditions:
+What you may do
 
-The above copyright notice and this permission notice shall be included in all
-copies or substantial portions of the Software.
+You may download Synapse from its makers and use it, free of charge, on your own computers and those of your organization. This is permission to use it: it stays the property of its copyright holder, and nothing here transfers ownership of it.
 
-THE SOFTWARE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR
-IMPLIED, INCLUDING BUT NOT LIMITED TO THE WARRANTIES OF MERCHANTABILITY,
-FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT. IN NO EVENT SHALL THE
-AUTHORS OR COPYRIGHT HOLDERS BE LIABLE FOR ANY CLAIM, DAMAGES OR OTHER
-LIABILITY, WHETHER IN AN ACTION OF CONTRACT, TORT OR OTHERWISE, ARISING FROM,
-OUT OF OR IN CONNECTION WITH THE SOFTWARE OR THE USE OR OTHER DEALINGS IN THE
-SOFTWARE.
+What needs permission
 
-The "Synapse" name, logo and the Spark character are not covered by this
-license and may not be used to promote other products without permission.
+Without the copyright holder's written permission you may not copy, except as downloading, installing, running and backing it up takes; modify; publish, distribute, sell, rent or sublicense Synapse, its source code or its program files, or any part of them. What the law lets you do despite such a term stays allowed.
+
+No warranty
+
+SYNAPSE IS PROVIDED "AS IS", WITHOUT WARRANTY OF ANY KIND, EXPRESS OR IMPLIED, INCLUDING THE WARRANTIES OF MERCHANTABILITY, FITNESS FOR A PARTICULAR PURPOSE AND NONINFRINGEMENT.
+
+Limitation of liability
+
+AS FAR AS THE LAW ALLOWS, THE COPYRIGHT HOLDER IS NOT LIABLE FOR ANY CLAIM, LOSS OR DAMAGE, DIRECT OR INDIRECT, THAT COMES FROM SYNAPSE OR FROM USING IT OR NOT BEING ABLE TO.
+
+Name and logo
+
+The “Synapse” name and logo may not be used to promote other products without permission.
+
+What belongs to others
+
+This license covers Synapse only. Microsoft Edge WebView2 and the other parts of Windows it uses are under their owner's terms.
+
+Earlier versions
+
+Versions 0.1.2 to 0.1.17 in this repository are an earlier program and were published under the MIT License. They stay
+under it; its text is in this file's history.
